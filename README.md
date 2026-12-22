@@ -5,10 +5,6 @@
 ## 关于我
 
 - 身份：大学在读，主攻全栈工程开发
-- 目前状态：左脑 Go、右脑 Rust，中间夹着 Java 和 Vue 反复横跳
-- 正在修炼：写出能跑、能维护、还能让未来的自己看懂的全栈代码
-- Fun fact：别人熬夜是为了梦想，我熬夜是为了让 Bug 先睡着
-- 欢迎交流：后端架构、系统编程、全栈开发，以及"为什么它在我电脑上能跑"
 
 ## 技术栈
 
@@ -17,12 +13,6 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 
-| 语言 | 方向 |
-| --- | --- |
-| Go | 高并发、服务端开发 |
-| Rust | 性能与内存安全，以及和编译器斗智斗勇 |
-| Java | 面向对象与企业级开发 |
-| Vue | 把想法变成看得见的界面 |
 
 ## 我的项目
 
